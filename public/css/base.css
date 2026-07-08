@@ -1,0 +1,17 @@
+body{
+    font-size: 14px;
+    font-weight: normal;
+}
+.home-face{
+    background-color: mediumaquamarine;
+}
+nav.navbar{
+    margin-bottom: 20px;
+}
+.main{
+    min-height: 100vh;
+}
+.footer{
+    height: 100px;
+    line-height: 100px;
+}
